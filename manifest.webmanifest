@@ -1,0 +1,73 @@
+{
+ "name": "Persisch lernen",
+ "short_name": "Persisch",
+ "description": "Persisch (Farsi) lernen mit Ton: Lernpfad zum Grundwortschatz, Karteikarten, Quiz, Verben und Bilder. Dazu Küche, Kultur und Natur des Nordirans.",
+ "lang": "de",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0d2a30",
+ "theme_color": "#0d2a30",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "screens/1-start.png",
+   "sizes": "720x1280",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Startseite mit Wort des Tages"
+  },
+  {
+   "src": "screens/2-quiz.png",
+   "sizes": "720x1280",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Abfrage mit Eintippen"
+  },
+  {
+   "src": "screens/3-bilder.png",
+   "sizes": "720x1280",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Wörter am Bild lernen"
+  },
+  {
+   "src": "screens/4-nordiran.png",
+   "sizes": "720x1280",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Rezepte aus dem Nordiran"
+  },
+  {
+   "src": "screens/5-breit.png",
+   "sizes": "1280x720",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Die App am Laptop"
+  }
+ ]
+}
