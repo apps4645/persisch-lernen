@@ -1,7 +1,7 @@
 {
  "name": "Persisch lernen",
  "short_name": "Persisch",
- "description": "Persisch (Farsi) lernen mit Ton: Lernpfad zum Grundwortschatz, Karteikarten, Quiz, Verben und Bilder. Dazu Küche, Kultur und Natur des Nordirans.",
+ "description": "Persisch (Farsi) lernen mit Ton: eine geführte Tageseinheit mit Wiederholen, neuen Wörtern, Sätzen, Hördialogen und Nachsprechen. Dazu eigene Sätze, Verbtabellen und Küche, Kultur und Natur des Nordirans.",
  "lang": "de",
  "dir": "ltr",
  "start_url": "./",
@@ -39,21 +39,21 @@
    "sizes": "720x1280",
    "type": "image/png",
    "form_factor": "narrow",
-   "label": "Startseite mit Wort des Tages"
+   "label": "Startseite mit der Tageseinheit"
   },
   {
-   "src": "screens/2-quiz.png",
+   "src": "screens/2-lernpfad.png",
    "sizes": "720x1280",
    "type": "image/png",
    "form_factor": "narrow",
-   "label": "Abfrage mit Eintippen"
+   "label": "Lernpfad in Stufen mit Meilensteinen"
   },
   {
-   "src": "screens/3-bilder.png",
+   "src": "screens/3-saetze.png",
    "sizes": "720x1280",
    "type": "image/png",
    "form_factor": "narrow",
-   "label": "Wörter am Bild lernen"
+   "label": "Sätze aus Wörtern bauen"
   },
   {
    "src": "screens/4-nordiran.png",
